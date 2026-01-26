@@ -43,7 +43,7 @@ No authorization required
 
 ## recognize_intent_from_sentence_intent_recognition_get
 
-> models::Recognized recognize_intent_from_sentence_intent_recognition_get(text)
+> models::RecognizedInput recognize_intent_from_sentence_intent_recognition_get(text)
 Recognize Intent From Sentence
 
 This will recognize the intent from a givin sentence and return the result parsed
@@ -57,7 +57,7 @@ Name | Type | Description  | Required | Notes
 
 ### Return type
 
-[**models::Recognized**](Recognized.md)
+[**models::RecognizedInput**](Recognized-Input.md)
 
 ### Authorization
 

@@ -92,7 +92,7 @@ pub async fn define_the_intent_and_entities_intent_recognition_populate_post(con
 }
 
 /// This will recognize the intent from a givin sentence and return the result parsed
-pub async fn recognize_intent_from_sentence_intent_recognition_get(configuration: &configuration::Configuration, text: &str) -> Result<models::Recognized, Error<RecognizeIntentFromSentenceIntentRecognitionGetError>> {
+pub async fn recognize_intent_from_sentence_intent_recognition_get(configuration: &configuration::Configuration, text: &str) -> Result<models::RecognizedInput, Error<RecognizeIntentFromSentenceIntentRecognitionGetError>> {
     // add a prefix to parameters to efficiently prevent name collisions
     let p_query_text = text;
 
@@ -119,8 +119,8 @@ pub async fn recognize_intent_from_sentence_intent_recognition_get(configuration
         let content = resp.text().await?;
         match content_type {
             ContentType::Json => serde_json::from_str(&content).map_err(Error::from),
-            ContentType::Text => return Err(Error::from(serde_json::Error::custom("Received `text/plain` content type response that cannot be converted to `models::Recognized`"))),
-            ContentType::Unsupported(unknown_type) => return Err(Error::from(serde_json::Error::custom(format!("Received `{unknown_type}` content type response that cannot be converted to `models::Recognized`")))),
+            ContentType::Text => return Err(Error::from(serde_json::Error::custom("Received `text/plain` content type response that cannot be converted to `models::RecognizedInput`"))),
+            ContentType::Unsupported(unknown_type) => return Err(Error::from(serde_json::Error::custom(format!("Received `{unknown_type}` content type response that cannot be converted to `models::RecognizedInput`")))),
         }
     } else {
         let content = resp.text().await?;
