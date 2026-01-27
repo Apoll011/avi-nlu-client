@@ -4,8 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**kind** | Option<**Kind**> |  (enum: entity) | [optional][default to Entity]
-**r#type** | Option<**String**> | Type identifier for entity objects | [optional][default to entity]
+**r#type** | Option<**Type**> |  (enum: entity) | [optional][default to Entity]
 **name** | **String** | Unique name for the entity | 
 **values** | [**Vec<models::ValuesInner>**](ValuesInner.md) | List of entity values. Can be strings or lists of synonyms (first item is canonical value) | 
 **automatically_extensible** | Option<**bool**> | Whether the engine can recognize values similar to but not exactly matching the provided values | [optional][default to true]
