@@ -4,6 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**kind** | Option<**Kind**> |  (enum: entity) | [optional][default to Entity]
 **r#type** | Option<**String**> | Type identifier for entity objects | [optional][default to entity]
 **name** | **String** | Unique name for the entity | 
 **values** | [**Vec<models::ValuesInner>**](ValuesInner.md) | List of entity values. Can be strings or lists of synonyms (first item is canonical value) | 

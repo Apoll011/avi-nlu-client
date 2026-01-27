@@ -4,6 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**kind** | Option<**Kind**> |  (enum: intent) | [optional][default to Intent]
 **r#type** | Option<**String**> | Type identifier for intent objects | [optional][default to intent]
 **name** | **String** | Unique name for the intent | 
 **utterances** | **Vec<String>** | Training examples showing different ways users might express this intent | 
