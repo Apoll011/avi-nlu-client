@@ -56,5 +56,3 @@ pub mod slot_value;
 pub use self::slot_value::SlotValue;
 pub mod validation_error;
 pub use self::validation_error::ValidationError;
-pub mod values_inner;
-pub use self::values_inner::ValuesInner;
