@@ -1,6 +1,6 @@
 [package]
 name = "avi_nlu_client"
-version = "1.7.7"
+version = "1.7.10"
 authors = ["tiagorobotik@gmail.com"]
 description = "Avi api server that handles complex and heavy tasks such as nlp etc."
 license = "Apache 2.0"
