@@ -163,7 +163,7 @@ pub async fn returns_the_instaled_engines_intent_recognition_installed_get(confi
     }
 }
 
-pub async fn train_or_reuse_the_intent_recognition_engine_intent_recognition_engine_post(configuration: &configuration::Configuration, r#type: Option<models::models::EngineTrainType>) -> Result<models::EngineTrain, Error<TrainOrReuseTheIntentRecognitionEngineIntentRecognitionEnginePostError>> {
+pub async fn train_or_reuse_the_intent_recognition_engine_intent_recognition_engine_post(configuration: &configuration::Configuration, r#type: Option<models::EngineTrainType>) -> Result<models::EngineTrain, Error<TrainOrReuseTheIntentRecognitionEngineIntentRecognitionEnginePostError>> {
     // add a prefix to parameters to efficiently prevent name collisions
     let p_query_type = r#type;
 
